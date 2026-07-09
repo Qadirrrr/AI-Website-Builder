@@ -1,0 +1,6 @@
+{
+  "name": "Weave",
+  "description": "AI-native website builder that turns conversational prompts into beautiful, production-ready pages live.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
